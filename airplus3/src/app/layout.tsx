@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "SuperPlus3",
   description: "Internal file upload portal - SuperPlus3",
+  icons: {
+    icon: "/AirhopLogo-light.ico",
+  },
 };
 
 export default function RootLayout({
