@@ -41,4 +41,4 @@ yarn-error.log*
 next-env.d.ts
 
 # Ignore local Claude context and memory
-.claude/settings.local.json
+.claude*
